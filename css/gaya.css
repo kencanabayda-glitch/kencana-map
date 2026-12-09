@@ -143,13 +143,25 @@ h3{font-weight:700;color:var(--biru-tua);font-size:1.1rem;margin:1.2rem 0 .4rem}
   .kontak li{flex-direction:column;gap:2px}
 }
 
+
 /* ----- Hormati pengguna yang mengurangi animasi ----- */
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation-duration:.01ms!important}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    transition-delay: 0s !important;
+    animation-duration: .01ms !important;
+  }
 }
 
-@keyframes muncul{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation-duration:.01ms!important}
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
-
-@keyframes muncul{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
