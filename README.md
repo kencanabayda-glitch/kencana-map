@@ -1,6 +1,8 @@
 # Portofolio Map Biru
 
-Website portofolio pribadi bertema **map folder interaktif** untuk kreator konten dan pengelola media sosial. Setiap tab membuka halaman dengan animasi sampul yang terlipat ke bawah.
+Website portofolio pribadi dengan konsep map folder interaktif yang menampilkan karya, konten digital, dan proyek kreatif dalam satu halaman.
+
+Website ini dibuat sebagai portofolio untuk bidang kreator konten dan pengelolaan media sosial.
 
 **Demo langsung:** https://kencanabayda-glitch.github.io/kencana-map/ 
 
@@ -26,12 +28,18 @@ assets/img/         foto profil dan gambar karya
 ```
 
 ## Cara Mengedit
-- **Teks:** buka `index.html`, cari komentar `UBAH`, lalu ganti teks dalam kurung siku `[ ... ]`.
-- **Foto dan karya:** taruh gambar di `assets/img/`, lalu ubah nama berkas pada `src` dan `data-gambar`.
-- **Warna dan kecepatan animasi:** bagian `:root` di `css/gaya.css` (samakan `--durasi` dengan `DURASI` di `js/skrip.js`).
 
-## Menerbitkan lewat GitHub Pages
-1. Unggah seluruh isi folder ke repositori GitHub (`index.html` harus berada di akar).
-2. Buka Settings, lalu Pages.
-3. Pada Source pilih "Deploy from a branch", pilih cabang `main` dan folder `/ (root)`, lalu simpan.
-4. Salin alamat situs yang muncul ke bagian "Demo langsung" di atas.
+- Teks: edit bagian yang tersedia di index.html.
+- Foto dan karya: simpan gambar di folder assets/img/, kemudian sesuaikan atribut src dan data-gambar.
+- Warna dan animasi: ubah variabel pada bagian :root di css/gaya.css.
+- Durasi animasi: sesuaikan nilai --durasi di CSS dengan DURASI di js/skrip.js.
+
+## Publikasi Website
+
+- Website dipublikasikan menggunakan GitHub Pages.
+- Unggah seluruh file proyek ke repositori GitHub.
+- Buka Settings → Pages.
+- Pilih Deploy from a branch.
+- Pilih branch main dan folder / (root).
+- Klik Save.
+- Tunggu proses publikasi selesai, kemudian buka alamat GitHub Pages yang tersedia.
