@@ -2,7 +2,7 @@
 
 Website portofolio pribadi bertema **map folder interaktif** untuk kreator konten dan pengelola media sosial. Setiap tab membuka halaman dengan animasi sampul yang terlipat ke bawah.
 
-**Demo langsung:** https://USERNAME.github.io/kencana-map/ 
+**Demo langsung:** https://kencanabayda-glitch.github.io/kencana-map/ 
 
 ## Teknologi
 - HTML5
