@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var DURASI = 800; // milidetik; samakan dengan --durasi di css/gaya.css
+  var DURASI = 1100; // milidetik; samakan dengan --durasi di css/gaya.css
   var panggung = document.getElementById('panggung');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var lapis = {};
