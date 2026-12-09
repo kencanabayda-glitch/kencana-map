@@ -9,8 +9,8 @@
   --biru-tua:#1D63B8;    /* badan map dan judul */
   --biru-muda:#BFE3F7;
   --arang:#2B2B2D;       /* label dan teks gelap */
-  --durasi:.8s;          /* kecepatan animasi (samakan dengan DURASI di js/skrip.js) */
-  --lengkung:cubic-bezier(.45,.05,.2,1);
+  --durasi:1.1s;
+  --lengkung:cubic-bezier(.22,.61,.36,1);
   --judul:clamp(3rem,12.5vw,10rem); /* diatur ulang oleh js/skrip.js agar pas dengan lebar layar */
 }
 body{background:var(--krem);color:var(--arang);font-family:'Figtree',system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
@@ -144,16 +144,7 @@ h3{font-weight:700;color:var(--biru-tua);font-size:1.1rem;margin:1.2rem 0 .4rem}
 }
 
 
-/* ----- Hormati pengguna yang mengurangi animasi ----- */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: .01ms !important;
-    transition-delay: 0s !important;
-    animation-duration: .01ms !important;
-  }
-}
+
 
 @keyframes muncul {
   from {
